@@ -1,4 +1,4 @@
-# PokéList — Тестовое задание Frontend
+# PokeList — Тестовое задание Frontend
 
 [![Astro](https://img.shields.io/badge/Astro-6.4.7-BC52EE?logo=astro&logoColor=white)](https://astro.build)
 [![React](https://img.shields.io/badge/React-19.2.7-61DAFB?logo=react&logoColor=white)](https://reactjs.org)
@@ -8,11 +8,11 @@
 
 ## 📖 Описание проекта
 
-**PokéList** — это одностраничное приложение, разработанное в рамках тестового задания на позицию Frontend-разработчика. Проект представляет собой интерактивный справочник покемонов, где пользователь может выбирать покемона из списка (в виде Chip-фишек) и просматривать его детальную информацию в карточке.
+**PokeList** — это одностраничное приложение, разработанное в рамках тестового задания на позицию Frontend-разработчика. Проект представляет собой интерактивный справочник покемонов, где пользователь может выбирать покемона из списка (в виде Chip-фишек) и просматривать его детальную информацию в карточке.
 
 **🔗 Ссылки:**
 - [GitHub репозиторий](https://github.com/kurd5083/evilunion-test)
-- [Деплой на Netlify/Vercel](https://evilunion.netlify.app)
+- [Деплой на Netlify](https://evilunion.netlify.app)
 
 ---
 
