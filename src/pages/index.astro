@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+import Header from '../components/Header';
+import PokemonList from '../components/PokemonList';
+
+import getPokemonList from '../api/getPokemonList';
+
+const pokemons = await getPokemonList();
+---
+
+<Layout>
+	<Header />
+  	<PokemonList client:load pokemons={pokemons}  />
+</Layout>
