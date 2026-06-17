@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: asdasd
+Sitemap: https://test-task-evil.netlify.app

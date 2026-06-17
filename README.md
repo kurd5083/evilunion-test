@@ -12,7 +12,7 @@
 
 **🔗 Ссылки:**
 - [GitHub репозиторий](https://github.com/kurd5083/evilunion-test)
-- [Деплой на Netlify/Vercel](https://evilunion.netlify.app)
+- [Деплой на Netlify/Vercel](https://test-task-evil.netlify.app)
 
 ---
 
