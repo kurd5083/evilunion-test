@@ -8,7 +8,7 @@ const getPokemon = async (pokemonUrl) => {
         return {
             id: pokemonData.id,
             name: pokemonData.name,
-            image: pokemonData.sprites.other['official-artwork'].front_default || pokemonData.sprites.front_default,
+            image: pokemonData.sprites.other['official-artwork'].front_default,
             height: pokemonData.height,
         }
     } catch (error) {

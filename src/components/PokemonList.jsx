@@ -106,7 +106,6 @@ export default function PokemonList({ pokemons }) {
 
 		try {
 			const result = await getPokemon(pokemon.url);
-			console.log(result)
 
 			setSelectedPokemon(result);
 		} catch (error) {

@@ -1,17 +1,18 @@
 # PokéList — Тестовое задание Frontend
 
-[![Astro](https://img.shields.io/badge/Astro-4.0+-BC52EE?logo=astro&logoColor=white)](https://astro.build)
-[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)](https://reactjs.org)
-[![Linaria](https://img.shields.io/badge/Linaria-5.0-FF6B6B)](https://linaria.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Astro](https://img.shields.io/badge/Astro-6.4.7-BC52EE?logo=astro&logoColor=white)](https://astro.build)
+[![React](https://img.shields.io/badge/React-19.2.7-61DAFB?logo=react&logoColor=white)](https://reactjs.org)
+[![Linaria](https://img.shields.io/badge/Linaria-5.0.4-FF6B6B)](https://linaria.dev)
+[![Axios](https://img.shields.io/badge/Axios-1.18.0-5A29E4?logo=axios&logoColor=white)](https://axios-http.com)
+[![Node.js](https://img.shields.io/badge/Node.js-22.12.0+-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 
 ## 📖 Описание проекта
 
 **PokéList** — это одностраничное приложение, разработанное в рамках тестового задания на позицию Frontend-разработчика. Проект представляет собой интерактивный справочник покемонов, где пользователь может выбирать покемона из списка (в виде Chip-фишек) и просматривать его детальную информацию в карточке.
 
 **🔗 Ссылки:**
-- [GitHub репозиторий](https://github.com/ваш-username/pokelist)
-- [Деплой на Netlify/Vercel](https://ваш-сайт.netlify.app)
+- [GitHub репозиторий](https://github.com/kurd5083/evilunion-test)
+- [Деплой на Netlify/Vercel](https://evilunion.netlify.app)
 
 ---
 
@@ -32,13 +33,12 @@
 
 ## 🛠 Технический стек
 
-| Технология | Назначение |
-|------------|------------|
-| **[Astro](https://astro.build)** | Фреймворк для статических сайтов с поддержкой Islands Architecture |
-| **[React](https://reactjs.org)** | Библиотека для создания интерактивных компонентов |
-| **[Linaria](https://linaria.dev)** | Zero-runtime CSS-in-JS для стилизации (все компоненты в `styled`) |
-| **[Axios](https://axios-http.com)** | HTTP-клиент для запросов к PokeAPI |
-| **[TypeScript](https://www.typescriptlang.org)** | Типизация для улучшения качества кода |
-| **PokeAPI** | Внешний источник данных о покемонах |
+| Технология | Версия | Назначение |
+|------------|--------|------------|
+| **[Astro](https://astro.build)** | `6.4.7` | Фреймворк для статических сайтов с поддержкой Islands Architecture |
+| **[React](https://reactjs.org)** | `19.2.7` | Библиотека для создания интерактивных компонентов |
+| **[Linaria](https://linaria.dev)** | `5.0.4` | Zero-runtime CSS-in-JS для стилизации (все компоненты в `styled`) |
+| **[Axios](https://axios-http.com)** | `1.18.0` | HTTP-клиент для запросов к PokeAPI |
+| **PokeAPI** | — | Внешний источник данных о покемонах |
 
 ---
