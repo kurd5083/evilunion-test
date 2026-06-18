@@ -8,6 +8,10 @@ const HeaderContainer = styled.header`
     max-width: 980px;
     margin: 0 auto;
     padding-top: 100px;
+    
+    @media (max-width: 480px) {
+        padding-top: 40px;
+    }
 `;
 
 const SiteName = styled.h1`

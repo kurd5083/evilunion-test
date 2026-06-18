@@ -12,11 +12,7 @@
 
 **🔗 Ссылки:**
 - [GitHub репозиторий](https://github.com/kurd5083/evilunion-test)
-<<<<<<< HEAD
 - [Деплой на Netlify/Vercel](https://test-task-evil.netlify.app)
-=======
-- [Деплой на Netlify](https://evilunion.netlify.app)
->>>>>>> c43bed764194dcaac5a754c073fb0dbc0883e7f0
 
 ---
 
@@ -31,7 +27,7 @@
   - Рост (в метрах)
   - Атака (Base Stat)
 - **Индикатор загрузки** при получении данных
-- **SEO-оптимизация**: Open Graph, Twitter Cards, robots.txt
+- **SEO-оптимизация**: Open Graph, Twitter Cards, robots.txt, sitemap.xml
 
 ---
 

@@ -11,6 +11,16 @@ const Container = styled.main`
     max-width: 980px;
     margin: 54px auto 0;
     padding-bottom: 100px;
+
+	@media (max-width: 1024px) {
+        flex-direction: column;
+		align-items: center;
+		gap: 40px;
+    }
+
+	@media (max-width: 480px) {
+        padding-bottom: 40px;
+    }
 `;
 
 const ChipsContainer = styled.div`
@@ -22,7 +32,7 @@ const ChipsContainer = styled.div`
 const Chip = styled.button`
     padding: 20px;
     border-radius: 44px;
-    background: ${props => props.isSelected ? '#177ad6' : '#1986EC'};
+    background: ${props => props.isSelected ? '#0d5fa8' : '#1986EC'};
     color: #FFFFFF;
     font-size: 20px;
     font-weight: 500;
@@ -72,9 +82,13 @@ const PokemonCard = styled.div`
 	gap: 44px;
 	padding: 44px 44px 16px;
 	background: #000000;
-	max-width: 500px;
+	height: 500px;
 	min-width: 484px;
 	color: #A0A0A0;
+
+	@media (max-width: 480px) {
+        min-width: 100%;
+    }
 `;
 
 const PokemonName = styled.h2`
@@ -106,7 +120,6 @@ export default function PokemonList({ pokemons }) {
 
 		try {
 			const result = await getPokemon(pokemon.url);
-
 			setSelectedPokemon(result);
 		} catch (error) {
 			console.error('Ошибка загрузки покемона:', error);
@@ -136,9 +149,9 @@ export default function PokemonList({ pokemons }) {
 					<ChipsContainer>
 						{pokemons.map((pokemon) => (
 							<Chip
-								key={pokemon.id}
+								key={pokemon.name}
 								onClick={() => handleChipClick(pokemon)}
-								isSelected={selectedPokemon?.id === pokemon.id}
+								isSelected={selectedPokemon?.name === pokemon.name}
 							>
 								{pokemon.name}
 							</Chip>
@@ -146,7 +159,7 @@ export default function PokemonList({ pokemons }) {
 					</ChipsContainer>
 
 					<PokemonCard key={selectedPokemon.id}>
-						<PokemonName>{selectedPokemon.name.charAt().toUpperCase() + selectedPokemon.name.slice(1)}</PokemonName>
+						<PokemonName>{selectedPokemon.name.charAt(0).toUpperCase() + selectedPokemon.name.slice(1)}</PokemonName>
 						<PokemonImg
 							src={selectedPokemon.image}
 							alt={selectedPokemon.name}
